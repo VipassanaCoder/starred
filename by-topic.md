@@ -3582,7 +3582,7 @@
 - [efficientgo/core](https://github.com/efficientgo/core) - Set of core packages every Go project needs. Minimal API, strictly versioned and with ~no dependencies.
 - [cncf/mentoring](https://github.com/cncf/mentoring) - 👩🏿‍🎓👨🏽‍🎓👩🏻‍🎓CNCF Mentoring + LFX + Summer of Code
 - [google/pprof](https://github.com/google/pprof) - pprof is a tool for visualization and analysis of profiling data
-- [hashicorp/raft-wal](https://github.com/hashicorp/raft-wal) - experimental raft storage
+- [hashicorp/raft-wal](https://github.com/hashicorp/raft-wal) - a smarter way to do raft storage
 - [kubernetes-sigs/kubernetes-mixin](https://github.com/kubernetes-sigs/kubernetes-mixin) - A set of Grafana dashboards and Prometheus alerts for Kubernetes.
 - [kelseyhightower/kube-cert-manager](https://github.com/kelseyhightower/kube-cert-manager) - Manage Lets Encrypt certificates for a Kubernetes cluster.
 - [heyform/heyform](https://github.com/heyform/heyform) - Open-Source Form Builder
