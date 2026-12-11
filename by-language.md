@@ -2149,7 +2149,7 @@
 ## Shell 
 
 - [mobtitude/docker-vpn-pptp](https://github.com/mobtitude/docker-vpn-pptp) - Simple VPN (PPTP) server in Docker
-- [MikaelElkiaer/dotfiles](https://github.com/MikaelElkiaer/dotfiles) - 
+- [MikaelElkiaer/dotfiles](https://github.com/MikaelElkiaer/dotfiles) - My personal dotfiles - mostly Nix
 - [endeavouros-team/welcome](https://github.com/endeavouros-team/welcome) - Source code for the Welcome app
 - [typecraft-dev/shmux](https://github.com/typecraft-dev/shmux) - the shell-script tmux management you didn't know you needed. baby
 - [rapenne-s/bento](https://github.com/rapenne-s/bento) - A KISS deployment tool to keep your NixOS fleet (servers & workstations) up to date.
