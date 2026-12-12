@@ -784,6 +784,7 @@
 - [SDGLBL/mcp-claude-code](https://github.com/SDGLBL/mcp-claude-code) - MCP implementation of Claude Code capabilities and more
 - [olimorris/codecompanion.nvim](https://github.com/olimorris/codecompanion.nvim) - ✨ AI Coding, Vim Style
 - [atuinsh/atuin](https://github.com/atuinsh/atuin) - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
+- [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim) - One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).
 
 ## cli 
 
@@ -2818,7 +2819,6 @@
 - [nvim-tree/nvim-tree.lua](https://github.com/nvim-tree/nvim-tree.lua) - A file explorer tree for neovim written in lua
 - [mason-org/mason.nvim](https://github.com/mason-org/mason.nvim) - Portable package manager for Neovim that runs everywhere Neovim runs. Easily install and manage LSP servers, DAP servers, linters, and formatters.
 - [L3MON4D3/LuaSnip](https://github.com/L3MON4D3/LuaSnip) - Snippet Engine for Neovim written in Lua.
-- [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim) - One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).
 - [nanotee/nvim-lua-guide](https://github.com/nanotee/nvim-lua-guide) - A guide to using Lua in Neovim
 - [numToStr/Comment.nvim](https://github.com/numToStr/Comment.nvim) - :brain: :muscle: // Smart and powerful comment plugin for neovim. Supports treesitter, dot repeat, left-right/up-down motions, hooks, and more
 - [folke/trouble.nvim](https://github.com/folke/trouble.nvim) - 🚦 A pretty diagnostics, references, telescope results, quickfix and location list to help you solve all the trouble your code is causing.
@@ -3362,7 +3362,7 @@
 - [nixified-ai/flake](https://github.com/nixified-ai/flake) - A Nix flake for many AI projects
 - [sivers/sivers](https://github.com/sivers/sivers) - my database and the web apps that use it
 - [MikaelElkiaer/nvim-config](https://github.com/MikaelElkiaer/nvim-config) - My personal Neovim config
-- [MikaelElkiaer/dotfiles](https://github.com/MikaelElkiaer/dotfiles) - 
+- [MikaelElkiaer/dotfiles](https://github.com/MikaelElkiaer/dotfiles) - My personal dotfiles - mostly Nix
 - [MikaelElkiaer/flux-twr](https://github.com/MikaelElkiaer/flux-twr) - FluxCD for home server
 - [nix-community/nixGL](https://github.com/nix-community/nixGL) - A wrapper tool for nix OpenGL application [maintainer=@guibou]
 - [endeavouros-team/welcome](https://github.com/endeavouros-team/welcome) - Source code for the Welcome app
@@ -5483,7 +5483,6 @@
 - [ryanoasis/vim-devicons](https://github.com/ryanoasis/vim-devicons) - Adds file type icons to Vim plugins such as: NERDTree, vim-airline, CtrlP, unite, Denite, lightline, vim-startify and many more
 - [preservim/nerdtree](https://github.com/preservim/nerdtree) - A tree explorer plugin for vim.
 - [mahanla/.dotfiles](https://github.com/mahanla/.dotfiles) - My Arch Linux Dot Files
-- [navarasu/onedark.nvim](https://github.com/navarasu/onedark.nvim) - One Dark & Light themes for Neovim, VS Code, Sublime Text and terminals. One Dark Classic: 6 styles, each with a light version (Ghostty, kitty, Alacritty, WezTerm, iTerm2, Windows Terminal).
 - [iamcco/markdown-preview.nvim](https://github.com/iamcco/markdown-preview.nvim) - markdown preview plugin for (neo)vim
 - [neovim/nvim-lspconfig](https://github.com/neovim/nvim-lspconfig) - Quickstart configs for Nvim LSP
 - [cmpadden/dotfiles](https://github.com/cmpadden/dotfiles) - Personal System Configuration Files
