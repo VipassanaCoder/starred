@@ -696,7 +696,6 @@
 - [contribsys/faktory](https://github.com/contribsys/faktory) - Language-agnostic persistent background job server
 - [vuvuzela/vuvuzela](https://github.com/vuvuzela/vuvuzela) - Private messaging system that hides metadata
 - [ikawaha/kanji](https://github.com/ikawaha/kanji) - This package is a library for the Japanese kanji, including the regular-use kanji characters (常用漢字表), etc.
-- [neibla/streaming-grpc-with-mtls](https://github.com/neibla/streaming-grpc-with-mtls) - Demo Golang project with a bidirectional streaming gRPC server and mTLS authentication
 - [determined-ai/determined](https://github.com/determined-ai/determined) - Determined is an open-source machine learning platform that simplifies distributed training, hyperparameter tuning, experiment tracking, and resource management. Works with PyTorch and TensorFlow.
 - [wvanlint/twf](https://github.com/wvanlint/twf) - Standalone tree view file explorer, inspired by fzf.
 - [cdarwin/go-koans](https://github.com/cdarwin/go-koans) - koans for go
